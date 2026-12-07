@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gael Asahí Jiménez — Portafolio</title>
+  <meta name="description" content="Portafolio de Gael Asahí Jiménez Gómez: software, datos y algoritmos.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <div class="window">
+    <div class="titlebar">
+      <span class="titlebar__dot"></span>
+      <span class="titlebar__text" id="titlebar-text"></span>
+    </div>
+
+    <nav class="nav" aria-label="Principal">
+      <a href="#about">Sobre mí</a>
+      <a href="#projects">Proyectos</a>
+      <a href="#skills">Habilidades</a>
+      <a href="#education">Formación</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+
+    <main class="content">
+      <header class="hero panel">
+        <p class="hero__eyebrow" id="hero-role"></p>
+        <h1 class="hero__name" id="hero-name"></h1>
+        <p class="hero__tags" id="hero-tags"></p>
+        <div class="hero__actions" id="hero-actions"></div>
+      </header>
+
+      <section class="panel reveal" id="about">
+        <h2 class="section-title">Sobre mí</h2>
+        <p id="about-text"></p>
+        <ul class="facts" id="about-facts"></ul>
+      </section>
+
+      <section class="panel reveal" id="projects">
+        <h2 class="section-title">Proyectos</h2>
+        <div class="filters" id="project-filters" role="group" aria-label="Filtrar proyectos"></div>
+        <div class="projects" id="project-list"></div>
+      </section>
+
+      <section class="panel reveal" id="skills">
+        <h2 class="section-title">Habilidades</h2>
+        <dl class="skills" id="skill-list"></dl>
+      </section>
+
+      <section class="panel reveal" id="education">
+        <h2 class="section-title">Formación</h2>
+        <div id="education-list"></div>
+        <h3 class="subsection-title">Idiomas y aprendizaje</h3>
+        <ul class="bullets" id="learning-list"></ul>
+      </section>
+
+      <section class="panel reveal" id="more">
+        <h2 class="section-title">Otros proyectos</h2>
+        <ul class="bullets" id="more-list"></ul>
+      </section>
+
+      <section class="panel reveal" id="contact">
+        <h2 class="section-title">Contacto</h2>
+        <ul class="contact" id="contact-list"></ul>
+      </section>
+    </main>
+
+    <footer class="footer" id="footer"></footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
