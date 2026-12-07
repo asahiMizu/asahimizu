@@ -1,45 +1,99 @@
-# Portfolio
+<div align="center">
 
-Static portfolio (HTML, CSS, vanilla JS) ready for GitHub Pages.
+<img src="assets/banner.svg" alt="Gael Asahí — software, datos y algoritmos" width="100%">
 
-## Structure
+<br>
 
-```
-index.html        Page skeleton
-css/style.css     Theme tokens (:root) and styles
-js/main.js        Content data (PORTFOLIO) and rendering
-assets/images/    Project screenshots
-assets/icons/     Favicon and icons
-documents/CV.pdf  Downloadable CV
-```
+<img src="https://img.shields.io/badge/Oaxaca-M%C3%A9xico-6f9f3a?style=flat-square" alt="Oaxaca, México">
+<img src="https://img.shields.io/badge/ITO-9.%C2%BA_semestre-4e7a22?style=flat-square" alt="ITO, 9.º semestre">
+<a href="https://codeberg.org/asahiMizu"><img src="https://img.shields.io/badge/Codeberg-asahiMizu-2185d0?style=flat-square&logo=codeberg&logoColor=white" alt="Codeberg"></a>
 
-## Edit content
+</div>
 
-All content lives in the `PORTFOLIO` object at the top of `js/main.js`.
+## ★ Sobre mí
 
-Add a project by appending an object to `PORTFOLIO.projects`:
+<img align="right" src="assets/bird.svg" alt="Pájaro lowpoly" width="150">
 
-```js
-{
-  title: "Name",
-  category: "Web",
-  summary: "One sentence.",
-  highlights: ["Detail one", "Detail two"],
-  stack: ["Python"],
-  image: "assets/images/name.png",
-  links: [{ label: "GitHub", url: "https://github.com/user/repo" }]
-}
-```
+¡Hola! Soy **Gael Asahí Jiménez Gómez**, estudiante de Ingeniería en Sistemas Computacionales en el Instituto Tecnológico de Oaxaca.
 
-`image`, `highlights`, `stack` and `links` are optional. Category filters are generated from the `category` values.
+Me interesan los **algoritmos**, el **cómputo científico**, la **ciencia de datos** y el **procesamiento de señales**. Me gusta aplicarlos a problemas técnicos: desde modelar contaminantes atmosféricos hasta separar notas de una grabación de audio.
 
-Replace the `"#"` URLs in `contact` and `links` with your real profiles.
+- 🌱 Aprendiendo **Rust** y **Tauri**
+- 🔭 Trabajando con Python, Java y desarrollo web
+- 📫 Escríbeme a [gael.jimenez.20.302@gmail.com](mailto:gael.jimenez.20.302@gmail.com)
 
-## Theme
+<br clear="right">
 
-Change the colors in the `:root` block of `css/style.css`.
+## ★ Proyectos
 
-## Deploy
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://codeberg.org/asahiMizu/Kaizen.py"><img src="assets/kaizen.jpg" alt="Kaizen" width="100%"></a><br>
+      <b><a href="https://codeberg.org/asahiMizu/Kaizen.py">Kaizen</a></b><br>
+      <sub>Escritorio · Python, PyQt5</sub><br>
+      <sub>Tablero Kanban, planificador semanal y matriz de Eisenhower.</sub>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://codeberg.org/asahiMizu/ComplexMatrix"><img src="assets/complex-matrix.jpg" alt="Complex Matrix" width="100%"></a><br>
+      <b><a href="https://codeberg.org/asahiMizu/ComplexMatrix">Complex Matrix</a></b><br>
+      <sub>Terminal · Java</sub><br>
+      <sub>Calculadora de complejos, vectores y matrices con evaluador de expresiones.</sub>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://codeberg.org/asahiMizu/gui_onsets"><img src="assets/onsets.jpg" alt="Segmentación de audio" width="100%"></a><br>
+      <b><a href="https://codeberg.org/asahiMizu/gui_onsets">Segmentación de audio</a></b><br>
+      <sub>Señales · Python, librosa, FFT</sub><br>
+      <sub>Detecta onsets, estima alturas y exporta notas MIDI y segmentos.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://codeberg.org/asahiMizu/CozyPos"><img src="assets/cozypos.jpg" alt="CozyPOS" width="100%"></a><br>
+      <b><a href="https://codeberg.org/asahiMizu/CozyPos">CozyPOS</a></b><br>
+      <sub>Web · Python, Masonite</sub><br>
+      <sub>Punto de venta académico con MVC, autenticación y pruebas.</sub>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/JoseDavidAg/marketplace_ito"><img src="assets/ito-marketplace.jpg" alt="ITO Marketplace" width="100%"></a><br>
+      <b><a href="https://github.com/JoseDavidAg/marketplace_ito">ITO Marketplace</a></b><br>
+      <sub>Web · Laravel, PHP</sub><br>
+      <sub>Plataforma para venta de productos entre estudiantes.</sub>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/HumbertoRodJrm20/ubicaditos-web"><img src="assets/ubicaditos.jpg" alt="Ubicaditos" width="100%"></a><br>
+      <b><a href="https://github.com/HumbertoRodJrm20/ubicaditos-web">Ubicaditos</a></b><br>
+      <sub>Web · Mapas</sub><br>
+      <sub>Rutas y paradas de transporte sobre un mapa.</sub>
+    </td>
+  </tr>
+</table>
 
-1. Push the `portfolio/` contents to a GitHub repository.
-2. Settings → Pages → Deploy from branch → `main` / root.
+## ★ Stack
+
+<p>
+<img src="https://img.shields.io/badge/Python-6f9f3a?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Java-6f9f3a?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/C++-6f9f3a?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/JavaScript-6f9f3a?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/SQL-6f9f3a?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
+<img src="https://img.shields.io/badge/PyTorch-6f9f3a?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+<img src="https://img.shields.io/badge/TensorFlow-6f9f3a?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
+<img src="https://img.shields.io/badge/scikit--learn-6f9f3a?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+<img src="https://img.shields.io/badge/FastAPI-6f9f3a?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Laravel-6f9f3a?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
+<img src="https://img.shields.io/badge/Tailwind-6f9f3a?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind">
+<img src="https://img.shields.io/badge/PostgreSQL-6f9f3a?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/SQLite-6f9f3a?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+<img src="https://img.shields.io/badge/MySQL-6f9f3a?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/MongoDB-6f9f3a?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/Git-6f9f3a?style=flat-square&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/Linux-6f9f3a?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+<img src="https://img.shields.io/badge/Docker-6f9f3a?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+</p>
+
+## ★ Contacto
+
+- ✉️ [gael.jimenez.20.302@gmail.com](mailto:gael.jimenez.20.302@gmail.com)
+- 🦜 [Codeberg · asahiMizu](https://codeberg.org/asahiMizu)
+- 📄 [Mi CV](documents/CV.pdf)
